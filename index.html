@@ -6,47 +6,146 @@
   <meta name="theme-color" content="#096e68">
   <meta name="description" content="Practice Traditional Chinese reading, writing, Mandarin listening, and speaking. Instant reading and listening scores, original questions, and voice recording.">
   <title>中文練習 · Traditional Chinese Practice</title>
-  <style>:root{font-family:"Segoe UI",system-ui,sans-serif;font-size:16px;color:#172a35;background:#f4f7fa;font-synthesis:none;--ink:#172a35;--muted:#61717d;--teal:#096e68;--teal-dark:#064e4a;--line:#dbe3e8;--soft:#e7f4f0;--red:#a33141;--round:18px}
-*{box-sizing:border-box}body{margin:0;line-height:1.6}button,input,select,textarea{font:inherit}button,a,input,select,textarea{touch-action:manipulation}button{cursor:pointer}button:disabled{opacity:.45;cursor:default}button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #a45b07;outline-offset:4px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.3}h1{font-size:clamp(2rem,3.5vw,3rem);font-weight:650;letter-spacing:-.035em}h2{font-size:1.5rem;letter-spacing:-.02em}h3{font-size:1.08rem}a{color:var(--teal)}button{border:0}svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}[hidden]{display:none!important}.skip{position:absolute;left:12px;top:-100px;z-index:20;background:#fff;padding:12px}.skip:focus{top:12px}
-.topbar{background:#fff;border-bottom:1px solid var(--line)}.topbar-inner{max-width:1240px;margin:auto;min-height:88px;padding:17px 36px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;color:var(--ink);background:none;text-align:left;padding:0}.brand-mark{display:grid;place-items:center;width:46px;height:46px;background:var(--teal-dark);color:white;border-radius:13px;font-family:"Microsoft JhengHei",serif;font-size:1.6rem}.brand strong{display:block;font-size:1.1rem;line-height:1.35}.brand small{font-size:.76rem;letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}.top-actions{display:flex;align-items:center;gap:20px}.plain{background:none;padding:7px 0;color:var(--teal);font-weight:600}.icon-button{display:flex;align-items:center;justify-content:center;gap:8px;background:white;border:1px solid var(--line);padding:9px 13px;border-radius:9px;color:var(--ink);font-size:.875rem}.steps-wrap{border-bottom:1px solid var(--line);background:#ffffff8c}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;max-width:1240px;margin:auto;padding:14px 36px}.step{display:flex;gap:12px;align-items:center;text-align:left;background:none;padding:11px 15px;border-radius:11px;color:var(--muted)}.step:hover{background:#edf3f5}.step.active{background:var(--soft);color:var(--teal-dark)}.step-symbol{width:33px;height:33px;display:grid;place-items:center;border-radius:50%;border:1px solid #ccd9dc;color:var(--muted);font-size:.9rem}.step.active .step-symbol{background:var(--teal);color:white;border-color:var(--teal)}.step.complete .step-symbol{border-color:#8db7a7;color:var(--teal);background:#eaf4ee}.step strong{display:block;font-size:.9rem;font-weight:650}.step small{font-size:.76rem}.step-cn{font-family:"Microsoft JhengHei",sans-serif;opacity:.75;margin-left:8px;font-weight:400}
-main{max-width:1240px;margin:auto;padding:40px 36px 30px;min-height:calc(100vh - 190px)}main:focus{outline:none}.eyebrow{font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.15em;color:var(--teal);margin-bottom:12px}.muted{color:var(--muted)}.subtitle{color:var(--muted);margin-top:15px;font-size:1.05rem;max-width:680px}.button{display:inline-flex;justify-content:center;align-items:center;gap:9px;min-height:47px;padding:11px 21px;border:1px solid var(--teal);border-radius:9px;color:white;background:var(--teal);font-weight:600;text-decoration:none;line-height:1.45}.button:hover:not(:disabled){background:var(--teal-dark);border-color:var(--teal-dark)}.button.secondary{background:#fff;border-color:#cbd7db;color:var(--ink)}.button.secondary:hover:not(:disabled){background:#edf4f3}.button.small{min-height:38px;font-size:.875rem;padding:8px 14px}.button.danger{background:white;border-color:#d6aeb5;color:var(--red)}.actions{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-top:25px}.hint{font-size:.875rem;color:var(--muted)}.small-note{font-size:.8rem;color:var(--muted)}
-.welcome{display:grid;grid-template-columns:1.3fr 1fr;gap:65px;align-items:center;margin:12px 0 35px}.welcome h1{max-width:580px}.welcome .subtitle{max-width:540px}.character-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;max-width:300px;justify-self:end;width:100%;transform:rotate(-3deg)}.character-grid div{display:flex;align-items:center;justify-content:center;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:15px;aspect-ratio:1;box-shadow:0 7px 22px #233a4605}.character-grid div:nth-child(2){background:#e3f1ed}.character-grid div:nth-child(3){background:#e8edf8}.character-grid b{font-family:"Microsoft JhengHei","Noto Serif TC",serif;font-size:3.6rem;line-height:1.2;font-weight:400;color:#25544e}.character-grid small{font-size:.72rem;letter-spacing:.15em;margin-top:9px;color:var(--muted)}.section-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin-top:35px}.section-card{background:#fff;border:1px solid var(--line);border-radius:var(--round);padding:24px 21px;text-align:left;color:var(--ink);display:flex;flex-direction:column;align-items:start;min-height:240px}.section-card:hover{border-color:#83afa4;box-shadow:0 7px 22px #183b3109}.section-card .section-icon{display:grid;place-items:center;width:42px;height:42px;background:#edf4f3;color:var(--teal);border-radius:10px;margin-bottom:19px}.section-card h2{font-size:1.1rem;margin-bottom:9px}.section-card p{font-size:.875rem;color:var(--muted)}.section-card .card-end{padding-top:22px;margin-top:auto;color:var(--teal);font-size:.8rem;font-weight:650}.home-bottom{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-top:25px}
-.page-heading{display:flex;justify-content:space-between;align-items:start;gap:20px;margin-bottom:25px}.page-heading h1{font-size:2.1rem}.page-heading .subtitle{font-size:.95rem;margin-top:11px}.question-count{font-size:.9rem;color:var(--muted);white-space:nowrap;padding-top:36px}.question-layout{display:grid;grid-template-columns:minmax(0,1.07fr) minmax(0,1fr);gap:27px;align-items:start}.panel{border:1px solid var(--line);background:#fff;border-radius:var(--round);padding:29px;min-width:0}.source-panel{background:#edf2f6}.source-label{font-size:.75rem;font-weight:700;letter-spacing:.12em;color:#526c7a;text-transform:uppercase;margin-bottom:10px}.situation{font-size:.95rem;color:#455b68;margin-bottom:21px}.source-sheet{padding:27px;border-radius:10px;background:#fff;box-shadow:0 4px 17px #192f3f05;font-family:"Microsoft JhengHei","PingFang TC",sans-serif;line-height:1.95;font-size:1.24rem;color:#233c46;overflow-wrap:anywhere}.source-sheet h2{font-size:1.5rem;line-height:1.6;letter-spacing:.025em;margin-bottom:15px}.source-sheet .source-kicker{font-size:.8rem;color:#6d7e8b;letter-spacing:.14em;margin-bottom:9px}.source-sheet .source-text{white-space:pre-line}.source-sheet .source-footer{border-top:1px solid #dce4e8;padding-top:16px;margin-top:20px;font-size:.92rem;color:#586f76}.source-sheet.poster{text-align:center;background:#f0ebfc;border:1px solid #dad2ed;padding-top:36px;padding-bottom:33px}.source-sheet.poster h2{font-size:2rem;color:#533581}.source-sheet.poster .source-text{font-size:1.45rem}.source-sheet.card{border-top:5px solid #297069;padding-top:27px}.source-sheet.card h2{font-size:2rem;letter-spacing:.16em}.source-sheet.notice{border-top:4px solid #d8a950}.source-sheet.advert{background:#153c50;color:#f4f8fc}.source-sheet.advert .source-kicker,.source-sheet.advert .source-footer{color:#c2d8df}.source-sheet.advert .source-footer{border-color:#416174}.source-sheet.article{font-size:1.16rem;line-height:2}.source-sheet.article h2{font-family:"Microsoft JhengHei",sans-serif;font-size:1.4rem}.source-sheet.message{font-size:1.17rem}
-.tag{display:inline-block;font-size:.75rem;letter-spacing:.04em;padding:4px 10px;border-radius:5px;background:#edf2f6;color:#516778;margin-bottom:16px;font-weight:600}.question-panel h2{font-size:1.25rem;line-height:1.5;letter-spacing:0}.question-panel .hint{margin-top:10px}.choices{padding:0;border:0;margin:23px 0 0;display:grid;gap:11px;min-width:0}.choice{display:flex;align-items:center;gap:12px;position:relative;padding:15px;border:1px solid var(--line);background:#fff;border-radius:10px;cursor:pointer;line-height:1.5;font-size:.96rem;min-height:59px}.choice:hover{border-color:#89aaa4}.choice:has(input:checked){border-color:var(--teal);background:var(--soft);box-shadow:0 0 0 1px var(--teal)}.choice input{width:18px;height:18px;accent-color:var(--teal);margin:0;flex:none}.choice .letter{color:var(--muted);font-size:.78rem;font-weight:650}.question-navigation{display:flex;gap:7px;flex-wrap:wrap;margin-top:20px}.question-dot{height:31px;width:31px;display:grid;place-items:center;border-radius:7px;background:transparent;color:var(--muted);border:1px solid #d2dee2;font-size:.8rem}.question-dot.answered{background:#e5eee9;border-color:#b2ccc0;color:#2d6050}.question-dot.current{background:var(--teal);color:white;border-color:var(--teal)}.bottom-actions{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:22px;margin-top:28px;border-top:1px solid var(--line)}.bottom-actions .hint{flex:1;text-align:center}.footer{display:flex;justify-content:space-between;gap:16px;color:#74838d;font-size:.75rem;margin-top:38px;padding-top:20px;border-top:1px solid var(--line)}.notice{padding:14px 18px;margin-top:19px;background:#e8f2f0;border-radius:9px;font-size:.9rem;color:#315e55}.notice.error{background:#fceeea;color:#8e3b29}
-.task-title{margin-bottom:16px}.task-title h2{font-size:1.5rem}.task-title p{font-family:"Microsoft JhengHei",sans-serif;color:var(--teal);font-size:1.05rem;margin-top:5px}.task-list{padding-left:22px;margin:18px 0}.task-list li{margin:11px 0;padding-left:3px;font-size:.96rem}.task-chinese{border-top:1px solid #d1dde3;padding-top:18px;margin-top:23px;font-family:"Microsoft JhengHei",sans-serif;font-size:1.06rem;line-height:1.95;color:#3a5864}.field-heading{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:13px}.field-heading span{font-size:.8rem;color:var(--muted)}textarea{font:1.2rem/1.9 "Microsoft JhengHei","Segoe UI",sans-serif;border:1px solid #bfcfd3;border-radius:9px;padding:17px;min-height:330px;resize:vertical;width:100%;display:block;color:var(--ink);background:white}textarea.notes{font-size:1rem;min-height:115px;margin-top:9px}.field-footer{display:flex;justify-content:space-between;gap:10px;margin-top:12px;font-size:.8rem;color:var(--muted)}.writing-guidance{margin-top:20px;font-size:.875rem;color:var(--muted)}
-.listening-player{text-align:center;padding:22px 12px 15px}.headphones-art{width:90px;height:90px;border-radius:50%;background:#dcebe9;color:var(--teal);display:grid;place-items:center;margin:3px auto 22px}.headphones-art svg{height:43px;width:43px}.listening-player.playing .headphones-art{animation:listen-pulse 1.5s ease-in-out infinite}.listening-player .actions{justify-content:center;margin-top:0}.audio-status{font-size:.875rem;color:var(--muted);margin:15px 0 22px;min-height:24px}.voice-caption{color:#5e737e;font-size:.78rem;line-height:1.6;margin-top:24px;overflow-wrap:anywhere}.voice-caption .plain{font-size:.82rem}.rate-row{display:flex;align-items:center;justify-content:center;gap:10px;font-size:.875rem}.select{appearance:none;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='m1 1 5 5 5-5' fill='none' stroke='%23536c73' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right 12px center;border:1px solid #c5d2d8;border-radius:8px;padding:9px 34px 9px 12px;color:var(--ink);max-width:100%}
-.score-hero{display:grid;grid-template-columns:160px 1fr;align-items:center;gap:28px;background:var(--teal-dark);color:white;border-radius:var(--round);padding:33px;margin-bottom:24px}.score-number{font-size:3.8rem;letter-spacing:-.05em;font-weight:650;line-height:1.2}.score-number small{font-size:1.7rem;letter-spacing:0;color:#adccc1;font-weight:400}.score-percent{color:#b5d5c9;font-size:.9rem;margin-top:8px}.score-hero h1{font-size:1.8rem}.score-hero p{color:#cfe2db;margin-top:12px;max-width:630px}.results-title{margin-top:32px;display:flex;justify-content:space-between;align-items:center;gap:15px}.review-list{display:grid;gap:12px;margin-top:18px}.review-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}.review-item summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:13px;padding:18px 21px;font-size:.95rem;font-weight:600}.review-item summary::-webkit-details-marker{display:none}.review-item summary:after{content:'+';font-size:1.4rem;color:var(--muted);margin-left:auto;flex:none}.review-item[open] summary:after{content:'−'}.mark{display:grid;place-items:center;width:27px;height:27px;border-radius:50%;background:#e7f3ec;color:#256744;flex:none;font-weight:700}.mark.wrong{background:#f8e8eb;color:#a23444}.review-body{padding:0 24px 25px 61px;font-size:.95rem}.review-body>p{margin-bottom:10px}.explanation{background:#f0f5f4;padding:15px;border-radius:9px;line-height:1.75;margin-top:16px}.review-source{margin-top:20px;border-top:1px solid var(--line);padding-top:16px}.review-source h3{font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:10px}.transcript{white-space:pre-line;font-size:1.08rem;line-height:1.95;font-family:"Microsoft JhengHei",sans-serif}.transcript .speaker{font-family:"Segoe UI",sans-serif;font-size:.75rem;font-weight:600;color:var(--teal);display:block;margin-top:12px}.transcript p{margin-bottom:12px}
-.recorder{text-align:center;padding:20px 0}.mic-disc{display:grid;place-items:center;margin:0 auto;width:70px;height:70px;border-radius:50%;background:#e4f0eb;color:var(--teal)}.mic-disc svg{width:31px;height:31px}.recorder.recording .mic-disc{background:#f9e7e9;color:#ac2f42;animation:listen-pulse 1.4s infinite}.record-clock{font-size:2.65rem;line-height:1.3;letter-spacing:-.03em;font-variant-numeric:tabular-nums;margin-top:16px}.record-status{color:var(--muted);font-size:.875rem;margin:8px 0 20px}.recording-slot audio{width:100%;margin-top:20px}.recording-slot .actions{justify-content:center;margin-top:10px}.record-note{font-size:.8rem;color:var(--muted);margin:17px 0 0}.notes-label{display:block;font-size:.875rem;color:var(--muted);margin-top:23px}.summary-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin:30px 0}.summary-card{padding:24px;background:#fff;border:1px solid var(--line);border-radius:14px}.summary-card .result-value{font-size:1.9rem;font-weight:650;display:block;line-height:1.25;margin:17px 0 8px}.summary-card .plain{font-size:.875rem;margin-top:15px}.response-review{padding:24px;background:#fff;border:1px solid var(--line);border-radius:13px;margin-top:15px}.response-review h3{margin-bottom:10px}.response-text{font-family:"Microsoft JhengHei",sans-serif;line-height:1.95;white-space:pre-wrap;overflow-wrap:anywhere;margin-top:15px}.complete-panel{background:#fff;border:1px solid var(--line);border-radius:var(--round);padding:32px}.complete-panel h1{font-size:2rem}
-.dialog{border:0;padding:28px;border-radius:18px;box-shadow:0 20px 80px #14292e33;width:calc(100% - 32px);max-width:560px;color:var(--ink);background:#fff}.dialog::backdrop{background:#14283388}.dialog-heading{display:flex;justify-content:space-between;align-items:start;gap:20px;margin-bottom:14px}.dialog-heading h2{font-size:1.5rem}.close-dialog{background:none;color:var(--muted);font-size:1.6rem;line-height:1;padding:2px 4px}.dialog label{display:block;font-size:.9rem;font-weight:600;margin:19px 0 8px}.dialog .select{width:100%;font-size:.875rem}.dialog .hint{font-size:.875rem}.dialog .actions{margin-top:20px}.live-status{font-size:.875rem;margin-top:16px;min-height:22px;color:var(--muted)}.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);padding:12px 20px;background:#183c42;color:white;border-radius:10px;box-shadow:0 6px 25px #0002;font-size:.9rem;z-index:30;max-width:calc(100% - 32px)}.sr-only{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-@keyframes listen-pulse{50%{box-shadow:0 0 0 11px #30847713}}
-@media(max-width:1000px){.topbar-inner,.steps{padding-left:25px;padding-right:25px}main{padding:32px 25px}.welcome{gap:35px}.character-grid{max-width:250px}.section-cards{grid-template-columns:repeat(2,1fr)}.section-card{min-height:205px}.question-layout{gap:20px}.panel{padding:23px}.source-sheet{padding:22px}.step{padding:10px}.step-cn{display:none}}
-@media(max-width:730px){.topbar-inner{padding:16px 20px;min-height:79px}.top-actions{gap:16px}.top-actions .icon-button span{display:none}.brand strong{font-size:1rem}.brand small{font-size:.66rem}.brand-mark{width:40px;height:40px}.steps{padding:10px 16px;gap:4px}.step{padding:9px 7px;gap:8px}.step-symbol{display:none}.step strong{font-size:.85rem}.step small{font-size:.7rem}.question-layout{grid-template-columns:1fr}.welcome{grid-template-columns:1fr 170px;gap:25px}.character-grid{gap:8px}.character-grid b{font-size:2.6rem}.character-grid small{font-size:.6rem}.welcome h1{font-size:2.25rem}.welcome .subtitle{font-size:.95rem}.welcome .actions{align-items:start}.summary-cards{grid-template-columns:repeat(2,1fr)}.score-hero{grid-template-columns:125px 1fr;padding:27px;gap:20px}.score-number{font-size:3.1rem}.score-hero h1{font-size:1.5rem}}
-@media(max-width:500px){main{padding:27px 18px 22px}.topbar-inner{padding:14px 18px}.top-actions .plain{display:none}.welcome{display:block;margin-top:4px}.character-grid{display:none}.welcome h1{font-size:2.4rem}.section-cards{gap:11px}.section-card{padding:20px 16px;min-height:231px}.section-card .section-icon{width:37px;height:37px;margin-bottom:15px}.section-card p{font-size:.82rem}.home-bottom{display:block}.home-bottom .plain{margin-top:10px}.page-heading{gap:10px}.page-heading h1{font-size:1.9rem}.question-count{font-size:.78rem;padding-top:34px}.page-heading .subtitle{font-size:.9rem}.panel{padding:22px}.source-sheet{padding:22px 19px}.question-panel h2{font-size:1.2rem}.bottom-actions{flex-wrap:wrap;gap:10px}.bottom-actions .hint{order:3;flex-basis:100%}.bottom-actions .button{padding:11px 16px}.score-hero{grid-template-columns:1fr;gap:17px}.score-hero h1{font-size:1.6rem}.review-item summary{padding:17px 15px;gap:10px}.review-body{padding:0 18px 22px}.summary-card{padding:20px 16px}.summary-card .result-value{font-size:1.55rem}.footer{display:block;line-height:1.9}.footer span{display:block}.dialog{padding:24px}.steps .step:nth-child(3){min-width:0}.field-heading{align-items:start}.field-heading span{font-size:.75rem}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+  <style>:root {
+  font: 100%/1.42 "Segoe UI", system-ui, sans-serif;
+  color: #192a30;
+  --green: #07645b;
+  --muted: #53666b;
+  --line: #d6dedd;
+  --tint: #f1f6f4;
+}
+* { box-sizing: border-box; }
+body, h1, h2, h3, p, fieldset { margin: 0; }
+body { background: white; }
+button, select, textarea, input { font: inherit; }
+button, select, summary, .choice { cursor: pointer; }
+button { border: 0; color: inherit; background: none; }
+button:disabled { opacity: .45; cursor: default; }
+:where(button, a, select, textarea, input, summary):focus-visible {
+  outline: 2px solid #ae6815;
+  outline-offset: 2px;
+}
+[hidden] { display: none !important; }
+h1 { font-size: 1.25rem; line-height: 1.25; }
+h2 { font-size: 1.1rem; line-height: 1.35; }
+h3 { font-size: 1rem; }
+[lang|="zh"] { font-family: "Microsoft JhengHei", "PingFang TC", sans-serif; }
+svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 1.7; vertical-align: middle; }
+.skip { position: absolute; left: .5rem; top: -5rem; z-index: 5; background: white; padding: .4rem; }
+.skip:focus { top: .3rem; }
+.topbar { border-bottom: 1px solid var(--line); }
+.topbar-inner, main { width: min(100%, 76rem); margin-inline: auto; padding-inline: clamp(.6rem, 2vw, 1.5rem); }
+.topbar-inner, .steps, .toolbar, .actions, .field-footer, .page-heading, .score-line, .results-title {
+  display: flex; align-items: center;
+}
+.topbar-inner { gap: .5rem; justify-content: space-between; }
+.steps { flex-wrap: wrap; }
+.step, .tools summary { min-height: 2.25rem; padding: .42rem .7rem; font-size: .94rem; }
+.step { border-bottom: 2px solid transparent; }
+.step:hover, .tools summary:hover, .choice:hover { background: var(--tint); }
+.step[aria-current] { border-color: var(--green); color: var(--green); font-weight: 650; }
+.tools { position: relative; flex: none; }
+.tools summary { color: var(--muted); }
+.menu { position: absolute; z-index: 4; right: 0; top: 100%; min-width: 10rem; padding: .2rem; background: white; border: 1px solid var(--line); }
+.menu button { display: block; width: 100%; padding: .45rem .6rem; text-align: left; }
+.menu button:hover { background: var(--tint); }
+main { padding-block: .7rem 1rem; }
+main:focus { outline: none; }
+.page-heading, .score-line { gap: .65rem; flex-wrap: wrap; margin-bottom: .7rem; }
+.page-heading h1 span { color: var(--muted); font-size: .85rem; font-weight: 400; }
+.meta, .hint, .small-note, .live-status, .field-footer, #record-status { color: var(--muted); font-size: .87rem; }
+.question-layout { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: clamp(.8rem, 2.2vw, 2rem); align-items: start; }
+.question-layout > section { min-width: 0; }
+.situation { font-size: .94rem; color: var(--muted); margin-bottom: .45rem; }
+.source-sheet { border-inline-start: 2px solid #9cb9b2; padding: .45rem .75rem; background: #f7f9f8; line-height: 1.55; font-size: 1.12rem; overflow-wrap: anywhere; }
+.source-sheet h2 { font-size: 1.18rem; margin-bottom: .24rem; }
+.source-sheet small { display: block; font-size: .875rem; color: var(--muted); }
+.source-sheet p, .transcript, .response-text { white-space: pre-line; }
+.source-sheet p + p, .source-sheet p + small { margin-top: .4rem; }
+.choices { padding: 0; border: none; margin-top: .45rem; min-width: 0; }
+.choice { display: flex; align-items: baseline; gap: .5rem; padding: .35rem .4rem; border-block-end: 1px solid var(--line); }
+.choice input { margin: 0; accent-color: var(--green); flex: none; }
+.choice:has(input:checked) { background: #e4f2eb; }
+.actions, .toolbar, .field-footer { gap: .45rem; flex-wrap: wrap; }
+.actions, .toolbar { margin-top: .55rem; }
+.button, .select { border-radius: 4px; border: 1px solid var(--green); padding: .27rem .7rem; min-height: 2rem; line-height: 1.3; }
+.button { background: var(--green); color: white; font-weight: 600; }
+.button:hover:not(:disabled) { background: #034e46; }
+.button.secondary, .select { color: #263a3b; background: white; border-color: #bdc9c8; }
+.button.secondary:hover:not(:disabled) { background: var(--tint); }
+.select { padding-inline: .35rem; max-width: 100%; }
+.plain { padding: .22rem 0; color: var(--green); text-decoration: underline; text-underline-offset: .14em; }
+.actions .plain + .plain { margin-inline-start: .45rem; }
+.context, .task-list, .task-list li + li { margin-top: .35rem; }
+.task-list { padding-inline-start: 1.3rem; margin-bottom: .5rem; }
+summary { color: var(--green); }
+details > p { margin-top: .3rem; }
+textarea { display: block; width: 100%; resize: vertical; margin-block: .3rem; padding: .45rem .55rem; border: 1px solid #b8c9c5; border-radius: 4px; line-height: 1.5; }
+.field-footer { font-size: .8rem; }
+.field-footer #save-status { margin-inline-start: auto; }
+.field-footer .plain { font-size: inherit; }
+#record-clock { font-variant-numeric: tabular-nums; }
+.recording #record-clock { color: #a02a35; }
+#recorder { margin-bottom: .55rem; }
+.recording-slot audio { width: min(100%, 24rem); display: block; margin-top: .35rem; }
+.recording-slot .actions { margin-top: .25rem; }
+.score-number { font-size: 1.25rem; color: var(--green); }
+.results-title { justify-content: space-between; margin-top: .8rem; }
+.review-list, .response-review { border-top: 1px solid var(--line); }
+.review-item { border-bottom: 1px solid var(--line); }
+.review-item > summary, .response-review > summary { padding-block: .35rem; }
+.review-item > summary { color: inherit; }
+.mark { color: var(--green); margin-inline: .15rem .35rem; font-weight: bold; }
+.mark.wrong { color: #a02a35; }
+.review-body { padding: .1rem .5rem .6rem 1.25rem; }
+.explanation, .review-source, .transcript, .transcript p + .speaker { margin-top: .4rem; }
+.transcript, .response-text { font-size: 1.05rem; line-height: 1.55; overflow-wrap: anywhere; }
+.speaker { display: block; color: var(--muted); font-size: .85rem; }
+.report-title { margin-block: .8rem .2rem; }
+.response-review p { padding-bottom: .4rem; }
+table { width: min(100%, 36rem); margin-block: .5rem; border-collapse: collapse; }
+th, td { padding: .25rem .6rem .25rem 0; text-align: left; border-bottom: 1px solid var(--line); }
+.dialog { width: min(calc(100% - 1.2rem), 27rem); max-height: 92vh; overflow: auto; color: inherit; background: white; border: 1px solid var(--line); border-radius: 6px; padding: .9rem; }
+.dialog::backdrop { background: #152d3659; }
+.dialog-heading { display: flex; justify-content: space-between; align-items: center; }
+.close-dialog { padding: .1rem .4rem; font-size: 1.25rem; }
+.dialog label { display: block; margin-block: .5rem .1rem; font-size: .9rem; }
+.dialog .select { display: block; width: 100%; }
+.notice, .toast { padding: .4rem .6rem; }
+.notice { background: var(--tint); margin-top: .55rem; font-size: .9rem; }
+.toast { position: fixed; bottom: .6rem; left: 50%; transform: translateX(-50%); width: max-content; max-width: 94vw; background: #163c37; color: white; border-radius: 4px; z-index: 8; }
+@media (max-width: 640px) {
+  .question-layout { grid-template-columns: minmax(0, 1fr); gap: .7rem; }
+  .topbar-inner { gap: .12rem; padding-inline: .35rem; }
+  .step, .tools summary { padding-inline: .4rem; font-size: .875rem; }
+  .source-sheet { padding: .35rem .55rem; }
+  .choice { min-height: 2.2rem; }
+}
+@media (pointer: coarse) {
+  .button, .step, .tools summary, .choice { min-height: 2.5rem; }
+}
 </style>
 </head>
 <body>
   <a href="#main" class="skip">Skip to practice</a>
-  <header class="topbar">
-    <div class="topbar-inner">
-      <button class="brand" data-action="home" aria-label="Practice home">
-        <span class="brand-mark" lang="zh-Hant">習</span>
-        <span><strong>Chinese practice</strong><small>Traditional Chinese · Mandarin</small></span>
-      </button>
-      <div class="top-actions">
-        <button class="plain" data-action="home">Overview</button>
-        <button class="icon-button" data-action="voices" aria-label="Voice settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4 6 8H3v8h3l5 4zM15 8a6 6 0 0 1 0 8M18 4a11 11 0 0 1 0 16"/></svg><span>Voice settings</span></button>
+  <header class="topbar"><div class="topbar-inner">
+    <nav id="steps" class="steps" aria-label="Practice sections"></nav>
+    <details class="tools" id="tools-menu">
+      <summary>Tools</summary>
+      <div class="menu">
+        <button data-action="summary">Practice overview</button>
+        <button data-action="voices">Voice settings</button>
+        <button data-action="export">Download responses</button>
       </div>
-    </div>
-  </header>
-  <div class="steps-wrap"><nav id="steps" class="steps" aria-label="Practice sections"></nav></div>
+    </details>
+  </div></header>
   <main id="main" tabindex="-1"></main>
   <dialog id="voice-dialog" class="dialog" aria-labelledby="voice-title">
     <div class="dialog-heading"><h2 id="voice-title">Mandarin voices</h2><button class="close-dialog" data-action="close-voices" aria-label="Close voice settings">×</button></div>
-    <p class="hint">Natural Taiwan Mandarin voices are selected when available. Dialogues use two voices; you can choose the same voice for both.</p>
+    
     <label for="voice-main">Main voice</label><select id="voice-main" class="select"></select>
     <label for="voice-second">Second speaker</label><select id="voice-second" class="select"></select>
-    <p id="voice-description" class="small-note" style="margin-top:13px"></p>
+    <p id="voice-description" class="small-note"></p>
     <label for="voice-speed">Playback speed</label><select id="voice-speed" class="select"><option value="0.85">Slower · 0.85×</option><option value="1">Normal · 1×</option><option value="1.15">Faster · 1.15×</option></select>
     <div class="actions"><button class="button" data-action="voice-sample">Try voices</button><button class="button secondary" data-action="audio-stop">Stop</button><button class="plain" data-action="refresh-voices">Refresh</button></div>
     <div id="voice-help" class="notice" hidden>No Mandarin voice is available in this browser. In Windows, open <strong>Settings → Time &amp; language → Speech → Manage voices → Add voices</strong> and add Chinese (Taiwan), then restart Edge and reopen this app.</div>
@@ -287,7 +386,7 @@ const characterCount = value => [...value.replace(/\s/g, '')].length;
 function freshState() {
   return {
     testId: test.id, attempt: Date.now().toString(36) + Math.random().toString(36).slice(2),
-    screen: 'home', section: 'reading',
+    screen: 'question', section: 'reading',
     index: {reading:0, writing:0, listening:0, speaking:0},
     answers: {reading:Array(10).fill(null), listening:Array(5).fill(null)},
     writing: ['', ''], notes: ['', ''], spoken: [false, false],
@@ -341,9 +440,6 @@ function score(section) {
   if (!sectionInfo(section)?.scored) return null;
   return test[section].reduce((total, question, index) => total + (state.answers[section][index] === question.answer ? 1 : 0), 0);
 }
-function hasProgress() {
-  return state.answers.reading.some(validChoice) || state.answers.listening.some(validChoice) || state.writing.some(text => text.trim()) || state.spoken.some(Boolean) || clips.size > 0;
-}
 function stopRecordedAudio() { document.querySelectorAll('audio').forEach(audio => audio.pause()); }
 function navigate(screen, section = state.section) {
   if (micState !== 'idle') { toast('Stop your recording before moving on.'); return; }
@@ -360,101 +456,143 @@ function enterSection(section) {
   navigate(sectionInfo(section).scored && state.done[section] ? 'result' : 'question', section);
 }
 function renderSteps() {
-  $('#steps').innerHTML = test.sections.map((section, index) => {
-    const active = !['home','summary'].includes(state.screen) && state.section === section.id;
-    return `<button class="step ${active ? 'active' : ''} ${state.done[section.id] ? 'complete' : ''}" data-action="section" data-section="${section.id}" ${active ? 'aria-current="step"' : ''}>
-      <span class="step-symbol" aria-hidden="true">${state.done[section.id] ? '✓' : index + 1}</span>
-      <span><strong>${section.title}<span class="step-cn" lang="zh-Hant">${section.chinese}</span></strong><small>${section.count} ${section.scored ? 'questions' : 'prompts'} · ${section.scored ? 'scored' : 'unscored'}</small></span>
-    </button>`;
+  $('#steps').innerHTML = test.sections.map(section => {
+    const active = !['home', 'summary'].includes(state.screen) && state.section === section.id;
+    const done = state.done[section.id];
+    return `<button class="step" data-action="section" data-section="${section.id}"
+      ${active ? 'aria-current="step"' : ''} aria-label="${section.title}${done ? ', completed' : ''}">
+      ${section.title}${done ? '<span aria-hidden="true"> ✓</span>' : ''}</button>`;
   }).join('');
-}
-function footer() {
-  return `<footer class="footer"><span>Original practice material · 繁體中文</span><span>${storageAvailable ? 'Progress stays in this browser.' : 'Browser storage unavailable. Download your responses to keep them.'}</span></footer>`;
 }
 function render() {
   renderSteps();
-  const views = {home:homeView, question:questionView, result:resultView, 'writing-done':writingDoneView, summary:summaryView};
-  $('#main').innerHTML = views[state.screen]() + footer();
+  const views = {home:summaryView, question:questionView, result:resultView, 'writing-done':writingDoneView, summary:summaryView};
+  $('#main').innerHTML = views[state.screen]() + (storageAvailable ? '' : '<p class="notice">Browser storage unavailable. Download your responses to keep them.</p>');
   refreshVoiceLabels();
   if (state.screen === 'question' && state.section === 'speaking') mountClip(state.index.speaking);
-  if (state.screen === 'summary') for (let i = 0; i < 2; i++) mountClip(i, true);
-}
-function homeView() {
-  const descriptions = {
-    reading: 'Signs, messages, advertisements, and short articles.',
-    writing: 'Describe your life and tell a story in your own words.',
-    listening: 'Everyday details, conversations, and an interview.',
-    speaking: 'Give recommendations and share your experiences.'
-  };
-  return `<section class="welcome">
-    <div><div class="eyebrow">Four skills. One practice session.</div><h1>Your Chinese practice,<br>at your pace.</h1><p class="subtitle">Build confidence in Traditional Chinese and Mandarin with everyday situations, short conversations, and room to express yourself.</p><div class="actions"><button class="button" data-action="start">${hasProgress() ? 'Continue practice' : 'Start practice'}</button><span class="hint">19 questions &amp; prompts · No time limit</span></div></div>
-    <div class="character-grid" aria-hidden="true">${[['讀','READ'],['寫','WRITE'],['聽','LISTEN'],['說','SPEAK']].map(([zh,en]) => `<div><b lang="zh-Hant">${zh}</b><small>${en}</small></div>`).join('')}</div>
-  </section><div class="section-cards">${test.sections.map(section => `<button class="section-card" data-action="section" data-section="${section.id}"><span class="section-icon">${icon(section.id)}</span><h2>${section.title} <span lang="zh-Hant" class="muted" style="font-weight:400;margin-left:5px">${section.chinese}</span></h2><p>${descriptions[section.id]}</p><span class="card-end">${state.done[section.id] ? (section.scored ? `${score(section.id)} / ${section.count} · Review answers` : 'Completed · Unscored') : `${section.count} ${section.scored ? 'questions · Section score' : 'prompts · Unscored'}`}</span></button>`).join('')}</div>
-  <div class="home-bottom"><p class="hint">Work through the four sections in order, or choose one to practice.<br>Reading and listening scores appear as soon as you finish each section.</p>${hasProgress() ? '<button class="plain" data-action="summary">View my progress</button>' : ''}</div>
-  <div id="home-voice-notice" class="notice" hidden>Before listening, choose a Mandarin voice. <button class="plain" data-action="voices">Voice settings</button></div>
-  ${hasProgress() ? '<button class="plain" style="margin-top:20px" data-action="reset">Start a fresh attempt</button>' : ''}`;
+  if (['home','summary'].includes(state.screen)) for (let i = 0; i < 2; i++) mountClip(i, true);
 }
 function pageHeading(section, index) {
-  return `<header class="page-heading"><div><div class="eyebrow">${section.title} <span lang="zh-Hant">/ ${section.chinese}</span></div><h1>${{reading:'Read and discover.',writing:'Make it your own.',listening:'Listen and understand.',speaking:'Tell your story.'}[section.id]}</h1><p class="subtitle">${section.instruction}</p></div><div class="question-count">${section.scored ? 'Question' : 'Prompt'} <strong>${index + 1}</strong> / ${section.count}</div></header>`;
+  const count = `${index + 1} / ${section.count}`;
+  const jump = section.scored ? `<select class="select" id="jump-question" aria-label="Jump to a question">
+    ${test[section.id].map((_, i) => `<option value="${i}" ${i === index ? 'selected' : ''}>${i + 1} / ${section.count}${validChoice(state.answers[section.id][i]) ? ' ✓' : ''}</option>`).join('')}
+  </select>` : `<span>${count}</span>`;
+  const detail = section.scored ? test[section.id][index].level : 'Unscored';
+  return `<header class="page-heading"><h1>${section.title} <span lang="zh-Hant">${section.chinese}</span></h1>
+    ${jump}<span class="meta">${detail}</span></header>`;
 }
 function passageView(passage) {
-  return `<article class="source-sheet ${passage.type}" lang="zh-Hant">${passage.kicker ? `<div class="source-kicker">${escapeHTML(passage.kicker)}</div>` : ''}<h2>${escapeHTML(passage.heading)}</h2><div class="source-text">${escapeHTML(passage.text)}</div>${passage.footer ? `<div class="source-footer">${escapeHTML(passage.footer)}</div>` : ''}</article>`;
+  return `<article class="source-sheet ${passage.type}" lang="zh-Hant">
+    ${passage.kicker ? `<small>${escapeHTML(passage.kicker)}</small>` : ''}
+    <h2>${escapeHTML(passage.heading)}</h2>
+    ${passage.text.split('\n\n').map(paragraph => `<p>${escapeHTML(paragraph)}</p>`).join('')}
+    ${passage.footer ? `<small>${escapeHTML(passage.footer)}</small>` : ''}</article>`;
 }
-function dots(section, index) {
-  if (!section.scored) return '';
-  return `<nav class="question-navigation" aria-label="Questions in this section">${test[section.id].map((_, i) => `<button class="question-dot ${i === index ? 'current' : ''} ${validChoice(state.answers[section.id][i]) ? 'answered' : ''}" data-action="jump" data-index="${i}" aria-label="Question ${i + 1}${validChoice(state.answers[section.id][i]) ? ', answered' : ', unanswered'}" ${i === index ? 'aria-current="step"' : ''}>${i + 1}</button>`).join('')}</nav>`;
+function navigation(section, index, disabled = false) {
+  const last = index === section.count - 1;
+  const finish = section.id === 'speaking' ? 'Finish practice' : `Finish ${section.id}`;
+  return `<div class="actions"><button class="button secondary" data-action="previous" ${index === 0 ? 'disabled' : ''}>Previous</button>
+    <button class="button" id="${section.scored ? 'next-question' : 'next-' + section.id}" data-action="next" ${disabled ? 'disabled' : ''}>${last ? finish : section.scored ? 'Next question' : 'Next prompt'}</button></div>`;
 }
 function questionView() {
-  const section = sectionInfo(state.section), index = state.index[section.id], question = test[section.id][index];
+  const section = sectionInfo(state.section);
+  const index = state.index[section.id];
   if (section.id === 'writing') return writingView(index);
   if (section.id === 'speaking') return speakingView(index);
+  const question = test[section.id][index];
+  const selected = state.answers[section.id][index];
   const source = section.id === 'reading' ? passageView(test.passages[question.source]) : playerView(question.source);
+  const options = question.options.map((choice, number) => `<label class="choice">
+    <input type="radio" name="answer" value="${number}" ${selected === number ? 'checked' : ''}>
+    <span>${escapeHTML(choice)}</span></label>`).join('');
   return pageHeading(section, index) + `<div class="question-layout">
-    <section class="panel source-panel"><div class="source-label">Situation</div><p class="situation">${escapeHTML(question.situation)}</p>${source}</section>
-    <section class="panel question-panel"><span class="tag">${question.level}</span><h2 id="question-title">${escapeHTML(question.question)}</h2><p class="hint">Choose the best answer.</p><fieldset class="choices" aria-labelledby="question-title"><legend class="sr-only">Answer choices</legend>${question.options.map((choice,i) => `<label class="choice"><input type="radio" name="answer" value="${i}" ${state.answers[section.id][index] === i ? 'checked' : ''}><span class="letter">${'ABCD'[i]}</span><span>${escapeHTML(choice)}</span></label>`).join('')}</fieldset>${dots(section,index)}</section>
-  </div><div class="bottom-actions"><button class="button secondary" data-action="previous" ${index === 0 ? 'disabled' : ''}>Previous</button><span class="hint">${section.id === 'reading' ? 'Your score appears after all 10 questions.' : 'Transcripts appear after the listening section.'}</span><button id="next-question" class="button" data-action="next" ${!validChoice(state.answers[section.id][index]) ? 'disabled' : ''}>${index === section.count - 1 ? 'Finish ' + section.title.toLowerCase() : 'Next question'}</button></div>`;
+    <section><p class="situation">${escapeHTML(question.situation)}</p>${source}</section>
+    <section><h2 id="question-title">${escapeHTML(question.question)}</h2>
+      <fieldset class="choices" aria-labelledby="question-title">${options}</fieldset>
+      ${navigation(section, index, !validChoice(selected))}</section></div>`;
 }
 function playerView(source) {
-  return `<div class="listening-player" id="listening-player"><div class="headphones-art">${icon('listening')}</div><div class="actions"><button class="button" data-action="play" data-source="${source}">${icon('play')}<span id="play-label">Play audio</span></button><button class="button secondary" data-action="audio-stop" aria-label="Stop audio">${icon('stop')}</button></div><p class="audio-status" id="audio-status" role="status">Listen as many times as you like.</p><div class="rate-row"><label for="playback-speed">Speed</label><select id="playback-speed" class="select">${speedOptions()}</select></div><p class="voice-caption"><span id="active-voice"></span><br><button class="plain" data-action="voices">Change voices</button></p></div>`;
+  return `<div id="listening-player"><div class="toolbar">
+    <button class="button" data-action="play" data-source="${source}"><span id="play-label">Play audio</span></button>
+    <button class="button secondary" data-action="audio-stop">Stop</button>
+    <select id="playback-speed" class="select" aria-label="Playback speed">${speedOptions()}</select>
+    <button class="plain" data-action="voices">Voices</button></div>
+    <p id="audio-status" class="hint" role="status"></p></div>`;
 }
 function speedOptions() {
   return [0.85,1,1.15].map(speed => `<option value="${speed}" ${state.settings.speed === speed ? 'selected' : ''}>${speed}×</option>`).join('');
 }
 function taskView(task) {
-  return `<div class="task-title"><h2>${escapeHTML(task.title)}</h2><p lang="zh-Hant">${escapeHTML(task.chineseTitle)}</p></div><p>${escapeHTML(task.situation)}</p><ul class="task-list">${task.tasks.map(point => `<li>${escapeHTML(point)}</li>`).join('')}</ul><p class="task-chinese" lang="zh-Hant">${escapeHTML(task.chinese)}</p>`;
+  return `<h2>${escapeHTML(task.title)}</h2><p class="context">${escapeHTML(task.situation)}</p>
+    <ul class="task-list">${task.tasks.map(point => `<li>${escapeHTML(point)}</li>`).join('')}</ul>
+    <details><summary>中文提示</summary><p lang="zh-Hant">${escapeHTML(task.chinese)}</p></details>`;
 }
 function writingView(index) {
-  return pageHeading(sectionInfo('writing'), index) + `<div class="question-layout"><section class="panel source-panel">${taskView(test.writing[index])}</section><section class="panel"><div class="field-heading"><label for="writing-answer"><strong>Your response</strong></label><span>Unscored</span></div><textarea id="writing-answer" lang="zh-Hant" spellcheck="false" placeholder="請在這裡寫下你的回答……" aria-describedby="writing-guidance">${escapeHTML(state.writing[index])}</textarea><div class="field-footer"><span id="save-status">${storageAvailable ? 'Saved on this device' : 'Not saved — download a copy'}</span><span><span id="character-count">${characterCount(state.writing[index])}</span> characters</span></div><p class="writing-guidance" id="writing-guidance">Answer each part of the prompt. Connect your ideas, explain your reasons, and add specific examples. Write as much as you need.</p><button class="plain" style="margin-top:15px" data-action="export">Download my responses</button></section></div><div class="bottom-actions"><button class="button secondary" data-action="previous" ${index === 0 ? 'disabled' : ''}>Previous</button><span class="hint">No score or grade is given for writing.</span><button class="button" data-action="next">${index === 1 ? 'Finish writing' : 'Next prompt'}</button></div>`;
+  const section = sectionInfo('writing');
+  return pageHeading(section, index) + `<div class="question-layout">
+    <section>${taskView(test.writing[index])}</section>
+    <section><label for="writing-answer"><strong>Your response</strong></label>
+      <textarea id="writing-answer" lang="zh-Hant" spellcheck="false" rows="6">${escapeHTML(state.writing[index])}</textarea>
+      <div class="field-footer"><span id="character-count">${characterCount(state.writing[index])}</span> characters
+        <span id="save-status">${storageAvailable ? 'Saved on this device' : 'Not saved'}</span>
+        <button class="plain" data-action="export">Download</button></div>
+      ${navigation(section, index)}</section></div>`;
 }
 function speakingView(index) {
+  const section = sectionInfo('speaking');
   const clip = clips.get(index);
-  return pageHeading(sectionInfo('speaking'), index) + `<div class="question-layout"><section class="panel source-panel">${taskView(test.speaking[index])}</section><section class="panel"><div class="field-heading"><strong>Your response</strong><span>Unscored</span></div><div class="recorder" id="recorder"><div class="mic-disc">${icon('speaking')}</div><div class="record-clock" id="record-clock">${formatTime(clip?.seconds || 0)}</div><p class="record-status" id="record-status" role="status">${clip ? 'Recording ready to play back.' : 'Start when you’re ready.'}</p><button class="button" id="record-button" data-action="record">${icon('speaking')}${clip ? 'Record again' : 'Start recording'}</button><div class="recording-slot" id="recording-${index}"></div><p class="record-note">Record, listen back, and try again as often as you like.<br>You can also practice aloud without recording.</p></div><label class="notes-label" for="speaking-notes">Planning notes (optional)</label><textarea class="notes" id="speaking-notes" placeholder="A few ideas to get you started…">${escapeHTML(state.notes[index])}</textarea></section></div><div class="bottom-actions"><button class="button secondary" data-action="previous" ${index === 0 ? 'disabled' : ''}>Previous</button><span class="hint">Your recording stays in this browser. Speaking is unscored.</span><button class="button" id="next-speaking" data-action="next">${index === 1 ? 'Finish practice' : 'Next prompt'}</button></div>`;
+  return pageHeading(section, index) + `<div class="question-layout">
+    <section>${taskView(test.speaking[index])}</section>
+    <section><h2>Speak in Mandarin</h2><p class="hint">Aim for 1–3 minutes. Recording is optional.</p>
+      <div id="recorder"><div class="toolbar">
+        <button class="button" id="record-button" data-action="record">${clip ? 'Record again' : 'Start recording'}</button>
+        <span id="record-clock">${formatTime(clip?.seconds || 0)}</span></div>
+        <p id="record-status" class="hint" role="status"></p><div class="recording-slot" id="recording-${index}"></div></div>
+      <details ${state.notes[index] ? 'open' : ''}><summary>Planning notes</summary>
+        <textarea id="speaking-notes" rows="2" aria-label="Planning notes">${escapeHTML(state.notes[index])}</textarea></details>
+      ${navigation(section, index)}</section></div>`;
 }
 function sourceReview(section, source) {
   if (section === 'reading') {
     const passage = test.passages[source];
-    return `<h3>Reading text</h3><div class="transcript" lang="zh-Hant">${escapeHTML([passage.kicker,passage.heading,passage.text,passage.footer].filter(Boolean).join('\n\n'))}</div>`;
+    return `<div class="transcript" lang="zh-Hant">${escapeHTML([passage.kicker,passage.heading,passage.text,passage.footer].filter(Boolean).join('\n\n'))}</div>`;
   }
   const audio = test.audio[source];
-  return `<h3>Mandarin transcript</h3><div class="transcript" lang="zh-Hant">${audio.turns.map(turn => `<span class="speaker" lang="en">Speaker ${turn.speaker + 1}</span><p>${escapeHTML(turn.text)}</p>`).join('')}</div><div class="actions"><button class="button secondary small" data-action="play" data-source="${source}">${icon('play')} Replay audio</button><button class="plain" data-action="audio-stop">Stop</button></div>`;
+  return `<div class="transcript" lang="zh-Hant">${audio.turns.map(turn => `<span class="speaker" lang="en">Speaker ${turn.speaker + 1}</span><p>${escapeHTML(turn.text)}</p>`).join('')}</div><div class="actions"><button class="button secondary small" data-action="play" data-source="${source}">${icon('play')} Replay audio</button><button class="plain" data-action="audio-stop">Stop</button></div>`;
 }
 function resultView() {
   const section = sectionInfo(state.section), points = score(section.id), percentage = Math.round(points / section.count * 100);
   const nextSection = section.id === 'reading' ? 'writing' : 'speaking';
-  return `<div class="eyebrow">${section.title} complete</div><section class="score-hero"><div><div class="score-number">${points}<small> / ${section.count}</small></div><div class="score-percent">${percentage}% correct</div></div><div><h1>${percentage === 100 ? 'Every answer correct.' : percentage >= 70 ? 'Good work. Keep building.' : 'Keep practicing. You’re learning.'}</h1><p>${percentage === 100 ? 'Use the explanations below to reinforce what you understood.' : 'Review the answers to see what you understood and what to work on next.'}</p></div></section><div class="actions"><button class="button" data-action="section" data-section="${nextSection}">Continue to ${nextSection}</button><button class="button secondary" data-action="retry" data-section="${section.id}">Try this section again</button></div><div class="results-title"><h2>Answer review</h2><button class="plain" data-action="expand-review">Expand all</button></div><div class="review-list">${test[section.id].map((question,index) => {
+  return `<header class="score-line"><h1>${section.title} score</h1><strong class="score-number">${points} / ${section.count}</strong><span>${percentage}% correct</span></header><div class="actions"><button class="button" data-action="section" data-section="${nextSection}">Continue to ${nextSection}</button><button class="button secondary" data-action="retry" data-section="${section.id}">Try this section again</button></div><div class="results-title"><h2>Answer review</h2><button class="plain" data-action="expand-review">Expand all</button></div><div class="review-list">${test[section.id].map((question,index) => {
     const chosen = state.answers[section.id][index], correct = chosen === question.answer;
-    return `<details class="review-item" ${!correct ? 'open' : ''}><summary><span class="mark ${correct ? '' : 'wrong'}" aria-label="${correct ? 'Correct' : 'Incorrect'}">${correct ? '✓' : '×'}</span><span>${index + 1}. ${escapeHTML(question.question)}</span></summary><div class="review-body"><p><strong>Your answer:</strong> ${escapeHTML(question.options[chosen] || 'Not answered')}</p>${!correct ? `<p><strong>Correct answer:</strong> ${escapeHTML(question.options[question.answer])}</p>` : ''}<div class="explanation">${escapeHTML(question.explanation)}</div><div class="review-source">${sourceReview(section.id,question.source)}</div></div></details>`;
+    return `<details class="review-item"><summary><span class="mark ${correct ? '' : 'wrong'}" aria-label="${correct ? 'Correct' : 'Incorrect'}">${correct ? '✓' : '×'}</span><span>${index + 1}. ${escapeHTML(question.question)}</span></summary><div class="review-body"><p><strong>Your answer:</strong> ${escapeHTML(question.options[chosen] || 'Not answered')}</p>${!correct ? `<p><strong>Correct answer:</strong> ${escapeHTML(question.options[question.answer])}</p>` : ''}<div class="explanation">${escapeHTML(question.explanation)}</div><details class="review-source"><summary>${section.id === 'reading' ? 'Reading text' : 'Mandarin transcript'}</summary>${sourceReview(section.id,question.source)}</details></div></details>`;
   }).join('')}</div>`;
 }
 function writtenResponses() {
-  return test.writing.map((task,index) => `<section class="response-review"><h3>${index + 1}. ${task.title}</h3><p class="response-text" lang="zh-Hant">${escapeHTML(state.writing[index] || 'No response written.')}</p></section>`).join('');
+  return test.writing.map((task, index) => `<details class="response-review"><summary>${escapeHTML(task.title)}</summary>
+    <p class="response-text" lang="zh-Hant">${escapeHTML(state.writing[index] || 'No response written.')}</p></details>`).join('');
 }
 function writingDoneView() {
-  return `<div class="eyebrow">Writing complete</div><section class="complete-panel"><h1>Your words are worth practicing.</h1><p class="subtitle">${state.writing.filter(text => text.trim()).length} of 2 responses written. This section is unscored.</p><div class="actions"><button class="button" data-action="section" data-section="listening">Continue to listening</button><button class="button secondary" data-action="export">Download my responses</button><button class="plain" data-action="section" data-section="writing">Edit responses</button></div></section>${writtenResponses()}`;
+  return `<h1>Writing complete</h1><p>${state.writing.filter(text => text.trim()).length} of 2 responses written. This section is unscored.</p>
+    <div class="actions"><button class="button" data-action="section" data-section="listening">Continue to listening</button>
+      <button class="plain" data-action="export">Download responses</button>
+      <button class="plain" data-action="section" data-section="writing">Edit responses</button></div>${writtenResponses()}`;
 }
 function summaryView() {
-  const complete = test.sections.every(section => state.done[section.id]);
-  return `<div class="eyebrow">${complete ? 'Practice complete' : 'Your progress'}</div><h1>${complete ? 'One session. Four skills stronger.' : 'Pick up where you left off.'}</h1><p class="subtitle">${complete ? 'Review your scores, revisit your writing, and listen to your recordings.' : 'Continue an unfinished section or review the work you’ve already done.'}</p><div class="summary-cards">${test.sections.map(section => `<section class="summary-card"><h3>${section.title}</h3><span class="result-value">${section.scored ? (state.done[section.id] ? score(section.id) + ' / ' + section.count : 'Not finished') : 'Unscored'}</span><p class="small-note">${section.scored ? (state.done[section.id] ? Math.round(score(section.id)/section.count*100) + '% correct' : 'Finish to see your score') : section.id === 'writing' ? state.writing.filter(text => text.trim()).length + ' responses written' : clips.size + ' recordings available'}</p><button class="plain" data-action="section" data-section="${section.id}">${state.done[section.id] ? 'Review' : 'Continue'}</button></section>`).join('')}</div><div class="actions"><button class="button" data-action="export">Download responses &amp; scores</button><button class="button secondary" data-action="reset">Start a fresh attempt</button></div><h2 style="margin-top:35px">Writing responses</h2>${writtenResponses()}<h2 style="margin-top:30px">Speaking recordings</h2>${test.speaking.map((task,index) => `<section class="response-review"><h3>${index + 1}. ${task.title}</h3><div class="recording-slot" id="summary-recording-${index}">${clips.has(index) ? '' : '<p class="hint">No recording for this prompt.</p>'}</div></section>`).join('')}`;
+  const rows = test.sections.map(section => {
+    const done = state.done[section.id];
+    const count = section.scored ? state.answers[section.id].filter(validChoice).length :
+      section.id === 'writing' ? state.writing.filter(text => text.trim()).length : state.spoken.filter(Boolean).length;
+    const result = section.scored ? (done ? `${score(section.id)} / ${section.count}` : '—') : 'Unscored';
+    return `<tr><th scope="row"><button class="plain" data-action="section" data-section="${section.id}">${section.title}</button></th>
+      <td>${count} / ${section.count}</td><td class="result-value">${result}</td></tr>`;
+  }).join('');
+  return `<h1>Practice overview</h1><table><thead><tr><th>Section</th><th>Progress</th><th>Score</th></tr></thead><tbody>${rows}</tbody></table>
+    <div class="actions"><button class="plain" data-action="export">Download responses &amp; scores</button>
+    <button class="plain" data-action="reset">Start a fresh attempt</button></div>
+    <h2 class="report-title">Writing responses</h2>${writtenResponses()}
+    <h2 class="report-title">Speaking recordings</h2>${test.speaking.map((task,i) => `<details class="response-review"><summary>${escapeHTML(task.title)}</summary>
+    <div class="recording-slot" id="summary-recording-${i}">No recording for this prompt.</div></details>`).join('')}`;
 }
 function next() {
   if (micState !== 'idle') { toast('Stop the recording before continuing.'); return; }
@@ -507,11 +645,8 @@ function refreshVoices() {
 }
 function refreshVoiceLabels() {
   const main = chosenVoice(), second = chosenVoice(1);
-  const caption = $('#active-voice');
-  if (caption) caption.textContent = main ? main.name : 'A Mandarin voice is needed to play audio.';
   $('#voice-description').textContent = main ? ([main,second].some(voice => voice && !voice.localService) ? 'An online voice is selected. Audio requires an internet connection.' : 'Installed voices selected. Audio can play offline.') : 'This browser has not provided a Mandarin voice.';
   $('#voice-help').hidden = !!main;
-  if ($('#home-voice-notice')) $('#home-voice-notice').hidden = !!main;
 }
 function setAudioStatus(message) {
   for (const selector of ['#audio-status','#voice-status']) if ($(selector)) $(selector).textContent = message;
@@ -633,7 +768,7 @@ async function openRecordings() {
       const current = clips.get(state.index.speaking);
       if (current) { $('#record-clock').textContent = formatTime(current.seconds); $('#record-status').textContent = 'Recording ready to play back.'; $('#record-button').innerHTML = icon('speaking') + 'Record again'; }
     }
-    if (state.screen === 'summary') render();
+    if (['home','summary'].includes(state.screen)) render();
   } catch { recordingDatabase = null; }
 }
 function writeClip(clip) {
@@ -769,7 +904,7 @@ async function resetAttempt() {
   if (recordingDatabase) {
     try { recordingDatabase.transaction('recordings','readwrite').objectStore('recordings').clear(); } catch { /* New attempt IDs prevent old clips from being restored. */ }
   }
-  navigate('home');
+  navigate('question', 'reading');
 }
 
 document.addEventListener('click', async event => {
@@ -781,6 +916,8 @@ document.addEventListener('click', async event => {
     else toast('Stop your recording before changing screens or playing audio.');
     return;
   }
+  const menu = $('#tools-menu');
+  if (menu) menu.open = false;
   switch (action) {
     case 'home': navigate('home'); break;
     case 'summary': navigate('summary'); break;
@@ -824,12 +961,17 @@ document.addEventListener('click', async event => {
 });
 document.addEventListener('change', event => {
   const target = event.target;
+  if (target.id === 'jump-question') {
+    state.index[state.section] = Number(target.value);
+    navigate('question');
+    return;
+  }
   if (target.name === 'answer') {
     state.answers[state.section][state.index[state.section]] = Number(target.value);
     saveState();
     $('#next-question').disabled = false;
-    const dot = document.querySelector('.question-dot.current');
-    if (dot) { dot.classList.add('answered'); dot.setAttribute('aria-label',`Question ${state.index[state.section]+1}, answered`); }
+    const option = $('#jump-question')?.selectedOptions?.[0];
+    if (option && !option.textContent.endsWith('✓')) option.textContent += ' ✓';
   }
   if (['voice-main','voice-second'].includes(target.id)) {
     stopSpeech();
